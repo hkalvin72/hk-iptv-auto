@@ -88,7 +88,7 @@ http://php.jdshipin.com/TVOD/iptv.php?id=rthk32
 http://tv.cloudcdn.me:80/live.ts?channelId=93748&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 tvg-name="beIN SPORTS 2 tvg-id="368366" tvg-country="體育" tvg-language="粵語" tvg-logo="https://iptv-pro.github.io/logo/bein2.png" group-title="體育頻道",beIN SPORTS 2
 http://tv.cloudcdn.me:80/live.ts?channelId=133114&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
-#EXTINF:-1 tvg-name="beIN SPORTS 3" tvg-id="368366" tvg-country="體育" tvg-language="粵語" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/BeIN_Sports_3_logo.svg/960px-BeIN_Sports_3_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260620221002" group-title="體育頻道",beIN SPORTS 3
+#EXTINF:-1 tvg-name="beIN SPORTS 3" tvg-id="368366" tvg-country="體育" tvg-language="粵語" tvg-logo="https://commons.wikimedia.org/wiki/File:BeIN_Sports_3_logo.svg#/media/File:BeIN_Sports_3_logo.svg" group-title="體育頻道",beIN SPORTS 3
 http://mtayeh.ottb.xyz/live/774710333494/659822672281/58579.ts
 #EXTINF:-1 tvg-name="SPOTV 1" tvg-id="368366" tvg-country="體育" tvg-language="粵語" tvg-logo="https://iptv-pro.github.io/logo/spotv.png" group-title="體育頻道",SPOTV 1
 http://tv.cloudcdn.me:80/live.ts?channelId=93748&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
