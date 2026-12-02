@@ -84,6 +84,16 @@ http://php.jdshipin.com/TVOD/iptv.php?id=rthk31
 https://rthklive2-lh.akamaihd.net/i/rthk32_1@168450/index_2052_av-b.m3u8
 #EXTINF:-1 tvg-name="港台電視32" tvg-id="368366" tvg-country="香港" tvg-language="粵語" tvg-logo="https://iptv-pro.github.io/logo/RTHK32.png" group-title="香港頻道",港台電視32
 http://php.jdshipin.com/TVOD/iptv.php?id=rthk32
+#EXTINF:-1 tvg-name="beIN SPORTS 1" tvg-id="368366" tvg-country="體育" tvg-language="粵語" tvg-logo="https://www.xn--rgv465a.top/tvlogo/beIN SPORTS 1.png" group-title="體育頻道",beIN SPORTS 1
+http://tv.cloudcdn.me:80/live.ts?channelId=93748&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 tvg-name="beIN SPORTS 2 tvg-id="368366" tvg-country="體育" tvg-language="粵語" tvg-logo="https://www.xn--rgv465a.top/tvlogo/beIN SPORTS 2.png" group-title="體育頻道",beIN SPORTS 2
+http://tv.cloudcdn.me:80/live.ts?channelId=133114&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 tvg-name="beIN SPORTS 3" tvg-id="368366" tvg-country="體育" tvg-language="粵語" tvg-logo="https://www.xn--rgv465a.top/tvlogo/beIN SPORTS 3.png" group-title="體育頻道",beIN SPORTS 3
+http://mtayeh.ottb.xyz/live/774710333494/659822672281/58579.ts
+#EXTINF:-1 tvg-name="SPOTV 1" tvg-id="368366" tvg-country="體育" tvg-language="粵語" tvg-logo="https://iptv-pro.github.io/logo/spotv.png" group-title="體育頻道",SPOTV 1
+http://tv.cloudcdn.me:80/live.ts?channelId=93748&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 tvg-name="SPOTV 2" tvg-id="368366" tvg-country="體育" tvg-language="粵語" tvg-logo="https://iptv-pro.github.io/logo/spotv2.png" group-title="體育頻道",SPOTV 2
+http://tv.cloudcdn.me:80/live.ts?channelId=133046&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 tvg-name="公視" tvg-id="368366" tvg-country="台灣" tvg-language="國語" tvg-logo="https://iptv-pro.github.io/logo/公视.png" group-title="台灣頻道",公視
 http://211.72.174.95:8116/0.ts
 #EXTINF:-1 tvg-name="台視" tvg-id="368366" tvg-country="台灣" tvg-language="國語" tvg-logo="https://iptv-pro.github.io/logo/台视.png" group-title="台灣頻道",台視
